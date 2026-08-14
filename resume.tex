@@ -1,0 +1,272 @@
+\documentclass[10.5pt,a4paper]{article}
+
+% ============ PACKAGES ============
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[margin=1.6cm,top=1.3cm,bottom=1.3cm]{geometry}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{tabularx}
+\usepackage{hyperref}
+\usepackage{paracol}
+\usepackage{parskip}
+
+% ============ COLORS ============
+\definecolor{navy}{HTML}{16305C}
+\definecolor{navytext}{HTML}{1F3864}
+\definecolor{lightgrey}{HTML}{4A4A4A}
+
+% ============ FONTS ============
+% Helvetica-style sans-serif, bundled with every LaTeX install (psnfss)
+\usepackage{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+
+% ============ HYPERLINKS ============
+\hypersetup{colorlinks=true, linkcolor=navy, urlcolor=navy}
+
+% ============ SECTION HEADER BANNER ============
+\newcommand{\sectionbanner}[1]{%
+  \vspace{4pt}
+  \noindent
+  \colorbox{navy}{\parbox{\dimexpr\textwidth-12pt}{\centering\color{white}\bfseries\fontsize{11}{13}\selectfont #1}}
+  \vspace{6pt}
+}
+
+% ============ LIST SETTINGS ============
+\setlist[itemize]{leftmargin=1.4em, itemsep=2pt, topsep=2pt, parsep=0pt, label=\textbullet}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+
+\begin{document}
+
+% ================= HEADER =================
+\begin{center}
+  {\fontsize{34}{34}\selectfont\color{navy} Daniel Lowe} {\large\itshape\color{navy} BSE(Hons)}\\[4pt]
+  {\large\itshape\color{navytext} Software Engineer with Commercial Experience in C\#, .NET \& IoT Systems}
+\end{center}
+
+
+\vspace{4pt}
+{\color{navy}\hrule height 1pt}
+\vspace{6pt}
+
+\noindent
+\begin{tabularx}{\textwidth}{XXX}
+  \centering \textcolor{navy}{\textbullet}\ \ +64 27 626 3098 &
+  \centering \textcolor{navy}{\textbullet}\ \ \href{mailto:danielsimonlowe@gmail.com}{danielsimonlowe@gmail.com} &
+  \centering \textcolor{navy}{\textbullet}\ \ \href{https://www.linkedin.com/in/daniel-simon-lowe/}{LinkedIn} \\
+\end{tabularx}
+
+% ================= OBJECTIVE =================
+\sectionbanner{Objective}
+\begin{itemize}
+  \item Seeking a Software Developer role where I can contribute my commercial experience in C\#/.NET development, full-stack engineering, debugging, and IoT systems while continuing to grow my technical skills.
+\end{itemize}
+
+% ================= PROFESSIONAL SUMMARY =================
+\sectionbanner{Professional Summary}
+\begin{paracol}{2}
+\begin{itemize}
+  \item Skilled full-stack Software Engineer with proven experience across software development, data structures and algorithms. Extensive background working across backend, frontend, and data-processing systems.
+  \item Highly adept at programming, debugging, analysing and optimising the performance of complex systems to improve overall efficiency.
+  \item Positive, supportive and friendly team member who can also work independently as required.
+  \item Analytical mindset with strong troubleshooting and diagnostic skills. Able to think creatively when resolving complex technical issues.
+\end{itemize}
+\switchcolumn
+\begin{itemize}
+  \item Qualifications include a Bachelor of Software Engineering with Honours. Genuine continuous learning and personal growth focus, with a commitment to keeping up to date with new technology.
+  \item Excellent communication and interpersonal skills, with the ability to develop trusted relationships.
+  \item High level of resilience and experienced working under pressure. Can multitask effectively in dynamic and fast-paced environments.
+  \item Proven time management skills, high attention to detail and able to manage numerous projects simultaneously.
+\end{itemize}
+\end{paracol}
+
+% ================= TECHNOLOGY / SOFTWARE KNOWLEDGE =================
+\sectionbanner{Technology / Software Knowledge}
+\begin{paracol}{4}
+\begin{itemize}
+  \item Agile
+  \item Azure DB
+  \item BPMN
+  \item C\# / C++
+  \item ChatGPT
+  \item CodeRabbit
+  \item Cursor
+\end{itemize}
+\switchcolumn
+\begin{itemize}
+  \item DevOps
+  \item EFCore
+  \item GitHub
+  \item gRPC
+  \item IoT Devices
+  \item Java Spring Boot
+  \item JavaScript
+\end{itemize}
+\switchcolumn
+\begin{itemize}
+  \item Kanban
+  \item MSTest
+  \item Neovim
+  \item .NET
+  \item NUnit
+  \item PostgreSQL
+  \item Python
+\end{itemize}
+\switchcolumn
+\begin{itemize}
+  \item React.js
+  \item Rust
+  \item SQL
+  \item UML
+  \item Visual Studio
+  \item Windows OS
+\end{itemize}
+\end{paracol}
+
+% ================= CAREER HISTORY =================
+\sectionbanner{Career History}
+
+\noindent{\color{navy}\bfseries Jun 2025 -- Present} \hfill {\bfseries FROG PARKING --- MANAW\={A}TU, NZ}\\
+{\color{lightgrey}\itshape Junior Software Engineer}
+
+\vspace{4pt}
+\textbf{Responsibilities:}
+\begin{itemize}
+  \item Work within a large production C\# .NET codebase (including legacy software and systems) to support distributed embedded parking infrastructure.
+  \item Transition to SOC2 compliance, working directly with customer data and the payment system.
+  \item Collaborate with colleagues in agile workflows, do bi-weekly sprints, attend standups, and review pull requests.
+  \item Develop applications/software as well as write and maintain automated and integration tests for fixes and features across multiple systems, to improve reliability and reduce regression risk.
+  \item Build and maintain integrations and backend workflows for production parking systems, supporting reliable data flow between services and field devices.
+  \item Investigate root causes of failures by analysing logs, tracing event flows, and reasoning across multiple interacting services and data pipelines.
+  \item Support PCI and SOC 2 compliance by reviewing code and documentation, identifying security risks, and ensuring no cardholder data is logged in production systems.
+  \item Engage in code reviews, both being reviewed and reviewing other people's code.
+  \item Troubleshoot problems and use AI-assisted development tools to investigate unfamiliar code or code changes.
+  \item Maintain high availability RESTful backend services for a critical IoT network, ensuring system stability for managing thousands of embedded devices.
+  \item Contribute to DevOps processes and compliance initiatives (SOC2 and PCI).
+  \item Support security and compliance initiatives by reviewing code and system behaviour.
+\end{itemize}
+
+\textbf{Key Projects Include:}
+
+\textit{Development}
+\begin{itemize}
+  \item Developed complex Angular frontend applications, including a map-based parking lot design interface.
+  \item Developed software for configuration management and hardware data interpretation for many IoT devices.
+  \item Built and deployed an integration pipeline ingesting external parking data (Orikan) via REST APIs into SQL-backed systems for downstream processing and reporting.
+  \item Developed frontend components, including a scheduling interface that allowed operators to configure special-day parking rules through a web page.
+\end{itemize}
+
+\textit{Project Support}
+\begin{itemize}
+  \item Contributed to a live production codebase, implementing fixes and improvements across backend and frontend systems.
+  \item Implemented an embedded feature where a local session on the embedded controller could switch the global session it was related to when more plate measurements came in.
+  \item Helped convert the legacy platform to the new FrogOne platform, moving data and recreating prior systems.
+  \item Refactored parking gates to use on-demand connections with the embedded controller, improving reliability.
+\end{itemize}
+
+\textit{Technical Problem-Solving}
+\begin{itemize}
+  \item Independently debugged and resolved ambiguous production issues across a distributed C\#/.NET platform involving REST APIs, SQL databases, embedded controllers, and Azure messaging infrastructure.
+  \item Diagnosed and resolved a concurrency issue on an embedded controller causing intermittent failures.
+  \item Debugged and resolved cross-system infrastructure issues, improving reliability across production workflows.
+  \item Diagnosed and resolved embedded system crashes caused by a memory leak by analysing logs, reproducing failure conditions, and isolating root causes across distributed components.
+  \item Diagnosed and resolved an issue with Azure service buses where some parking sessions were not being sent to local controllers, ensuring system reliability.
+\end{itemize}
+
+\textit{Other Major Achievements}
+\begin{itemize}
+  \item Recognised for consistently completing all assignments and projects on time and to an exceptionally high standard.
+\end{itemize}
+
+\vspace{6pt}
+\noindent{\color{navy}\bfseries Nov 2023 -- Jan 2024 \& Nov 2024 -- Feb 2025} \hfill {\bfseries KAHU EV --- MANAW\={A}TU, NZ}\\
+{\color{lightgrey}\itshape Software Engineer Intern}
+
+\vspace{4pt}
+\textbf{Responsibilities:}
+\begin{itemize}
+  \item Design and implement web-based interfaces for route and vehicle simulation.
+  \item Collaborate with mechanical engineers to support energy consumption simulation development.
+  \item Work across backend logic, data processing and UI development in collaboration with a cross-functional engineering team.
+  \item Validate simulation outputs against real-world vehicle telemetry to quantify model error and ensure reliability.
+  \item Evaluate modelling approaches and data limitations to assess feasibility and accuracy of vehicle energy predictions.
+  \item Develop internal tools and dashboards for visualising vehicle telemetry and operational data to support troubleshooting and analysis.
+\end{itemize}
+
+\textbf{Key Projects Include:}
+
+\textit{Development}
+\begin{itemize}
+  \item Designed and implemented data-processing and backend logic to support vehicle and route simulation features.
+  \item Created a complex UI for inputting route and vehicle data for simulation using leaflet and multiple forms.
+  \item Created a route-aware vehicle energy consumption estimator using vehicle and road features.
+  \item Built a pure PHP internal calendar and time-keeping system and interface for task planning, scheduling and recording work.
+  \item Developed a PHP-generated dynamic SVG timeline view for internal task planning and reporting.
+  \item Built a dashboard to visualise EV data, enabling faster troubleshooting.
+  \item Developed a geospatial data pipeline process and integrated multi-sources of road data, including elevation from heightmaps and road geometry from OpenStreetMap.
+  \item Created web-based interfaces for route and vehicle simulation, including interactive map-based inputs and dynamic forms.
+  \item Built and integrated a vehicle energy consumption simulation feature into a production system used for customer decision-making.
+\end{itemize}
+
+\textit{Project Support}
+\begin{itemize}
+  \item Optimised a React-based vehicle data display frontend to dynamically load vehicle data, improving load times from a minute to around a second.
+  \item Collaborated with experienced mechanical engineers to develop a vehicle model for energy consumption modelling.
+  \item Iteratively profiled and optimised the vehicle simulator to meet a sub-5-minute runtime target for cross-USA route trip simulation.
+\end{itemize}
+
+\textit{Technical Problem-Solving}
+\begin{itemize}
+  \item Resolved a PHP memory leak in the route report generator that was causing it to crash.
+\end{itemize}
+
+\textit{Other Major Achievements}
+\begin{itemize}
+  \item Significantly improved efficiency by improving internal tooling and dashboards, and debugging production issues. This reduced downtime, costs and audit risk, improved observability, and achieved faster resolution of key issues.
+  \item In recognition of outstanding work and technical skills, awarded a second internship that would have progressed into full-time employment. However, due to lack of project funding, this did not progress.
+\end{itemize}
+
+% ================= QUALIFICATIONS =================
+\sectionbanner{Qualifications and Professional Development}
+\begin{itemize}
+  \item \textbf{Bachelor of Software Engineering with Honours} -- University of Canterbury, NZ (2021--2024)
+  \begin{itemize}
+    \item \textit{Honours Project: Battery State of Health Estimation}
+    \item Designed and implemented software for battery capacity estimation using physics-based modelling and optimisation techniques.
+    \item Developed an initial battery prognostics project in Python, then later reimplemented the project with a different approach in C++.
+    \item Read multiple papers and investigated multiple battery models and algorithms to complete the project.
+  \end{itemize}
+\end{itemize}
+
+% ================= PROFESSIONAL MEMBERSHIPS =================
+\sectionbanner{Professional Memberships}
+\begin{itemize}
+  \item Information Technology Professionals (ITP) NZ
+  \item Engineering New Zealand
+\end{itemize}
+
+% ================= INTERESTS =================
+\sectionbanner{Interests}
+\begin{itemize}
+  \item Working on personal software projects; exploring new programming languages; reading software engineering books; watching and reading a wide variety of non-fiction popular science media; reading fiction books.
+\end{itemize}
+
+% ================= REFEREES =================
+\sectionbanner{Referees}
+\begin{paracol}{2}
+\textbf{Professor Tim Bell}\\
+Supervisor -- Honours Project\\
+University of Canterbury\\
+M: +64 27 433 1998\\
+E: \href{mailto:tim.bell@canterbury.ac.nz}{tim.bell@canterbury.ac.nz}
+\switchcolumn
+\textbf{Jonathon Tate-Rushworth}\\
+Supervisor -- KAHU EV\\
+M: +64 22 352 8716\\
+E: \href{mailto:jonathon.taterushworth@kahuev.com}{jonathon.taterushworth@kahuev.com}
+\end{paracol}
+
+\end{document}
